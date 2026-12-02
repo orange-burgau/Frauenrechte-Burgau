@@ -3,27 +3,243 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Frauenrechte Burgau">
-    <title>Frauenrechte Burgau</title>
+    <meta name="description" content="Zahlen, Fakten und Hilfe zum Thema Gewalt gegen Frauen – verständlich aufbereitet für Burgau und Umgebung.">
+    <meta name="theme-color" content="#f5f1e8">
+    <title>Gewalt ist keine Privatsache — Frauenrechte Burgau</title>
     <link rel="stylesheet" href="assets/css/style.css">
   </head>
   <body>
     <header class="site-header">
+      <a class="brand" href="#start" aria-label="Frauenrechte Burgau – Startseite">
+        <span class="brand__mark" aria-hidden="true">F!</span>
+        <span>Frauenrechte<br>Burgau</span>
+      </a>
       <nav class="nav" aria-label="Hauptnavigation">
-        <a class="nav__brand" href="#" aria-label="Startseite">Frauenrechte Burgau</a>
+        <a href="#zahlen">Die Zahlen</a>
+        <a href="#wissen">Wissen hilft</a>
+        <a href="#mithelfen">Was tun?</a>
+        <a class="nav__help" href="#hilfe">Hilfe finden <span aria-hidden="true">↗</span></a>
+        <label class="theme-picker">
+          <span>Theme</span>
+          <select class="theme-picker__select" aria-label="Design-Theme auswählen">
+            <option value="default">Sachlich</option>
+            <option value="claymorphism">Claymorphism</option>
+            <option value="neobrutalism">Neobrutalism</option>
+            <option value="glassmorphism">Glassmorphism</option>
+            <option value="midnight">Mitternacht</option>
+            <option value="ocean">Ozean</option>
+            <option value="forest">Wald</option>
+            <option value="sunset">Sonnenuntergang</option>
+            <option value="monochrome">Monochrom</option>
+            <option value="sakura">Sakura</option>
+            <option value="retro">Retro</option>
+            <option value="ember">Glut</option>
+            <option value="arctic">Arktis</option>
+            <option value="contrast">Hoher Kontrast</option>
+          </select>
+        </label>
       </nav>
     </header>
 
-    <main>
-      <section class="hero">
-        <h1>Frauenrechte in Burgau</h1>
-        <p>Informationen, Unterstützung und Austausch für alle, denen Gleichberechtigung wichtig ist.</p>
+    <main id="start">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot"></span> Hinschauen. Einstehen. Verändern.</p>
+          <h1 id="hero-title">Gewalt ist<br>keine <span>Privat-<br class="mobile-break">sache.</span></h1>
+          <p class="hero__intro">Gewalt gegen Frauen passiert überall — auch in unserer Nachbarschaft. Zahlen machen sichtbar, was oft unsichtbar bleibt.</p>
+          <a class="button button--dark" href="#zahlen">Fakten entdecken <span aria-hidden="true">↓</span></a>
+          <button class="snake-secret-trigger" type="button" hidden>Snake spielen</button>
+        </div>
+        <div class="hero__art" aria-label="Illustration: Gemeinsam gegen Gewalt">
+          <div class="art-sticker art-sticker--top">NICHT<br>WEGSEHEN</div>
+          <div class="art-shape">
+            <div class="art-shape__sun"></div>
+            <div class="art-shape__person art-shape__person--one"><i></i><b></b></div>
+            <div class="art-shape__person art-shape__person--two"><i></i><b></b></div>
+            <div class="art-shape__person art-shape__person--three"><i></i><b></b></div>
+            <div class="art-shape__ground"></div>
+            <span class="art-shape__caption">Gemeinsam<br>sind wir lauter.</span>
+          </div>
+          <div class="art-sticker art-sticker--bottom" aria-hidden="true">!</div>
+        </div>
+        <div class="hero__side-note">EIN THEMA, DAS UNS ALLE ANGEHT <span>✳</span></div>
+      </section>
+
+      <div class="ticker" aria-label="Gewalt gegen Frauen geht uns alle an">
+        <div class="ticker__track" aria-hidden="true">
+          <span>Gewalt ist keine Privatsache</span><b>✳</b><span>Hinschauen statt schweigen</span><b>✳</b><span>Hilfe ist da</span><b>✳</b><span>Gewalt ist keine Privatsache</span><b>✳</b><span>Hinschauen statt schweigen</span><b>✳</b><span>Hilfe ist da</span><b>✳</b>
+        </div>
+      </div>
+
+      <section class="stats section-wrap" id="zahlen" aria-labelledby="stats-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / Die Lage in Zahlen</p>
+            <h2 id="stats-title">Das ist keine<br><span>Randerscheinung.</span></h2>
+          </div>
+          <p class="section-heading__aside">Hinter jeder Zahl steht ein Mensch. Statistiken zeigen das Ausmaß — und warum Wegsehen keine Option ist.</p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card stat-card--yellow">
+            <div class="stat-card__top"><span>WELTWEIT</span><span class="stat-card__icon" aria-hidden="true">↗</span></div>
+            <p class="stat-card__number">1 <small>von</small> 3</p>
+            <p class="stat-card__text">Etwa jede dritte Frau erlebt im Laufe ihres Lebens körperliche oder sexuelle Gewalt.</p>
+            <p class="stat-card__source">WHO · weltweite Schätzung</p>
+            <span class="stat-card__scribble" aria-hidden="true">!</span>
+          </article>
+          <article class="stat-card stat-card--pink">
+            <div class="stat-card__top"><span>DEUTSCHLAND · 2023</span><span class="stat-card__icon" aria-hidden="true">↗</span></div>
+            <p class="stat-card__number">256.276</p>
+            <p class="stat-card__text">Menschen wurden als Betroffene häuslicher Gewalt polizeilich erfasst.</p>
+            <p class="stat-card__source">BKA · Bundeslagebild 2023</p>
+            <span class="stat-card__scribble stat-card__scribble--heart" aria-hidden="true">♥</span>
+          </article>
+          <article class="stat-card stat-card--blue">
+            <div class="stat-card__top"><span>DAVON WEIBLICH</span><span class="stat-card__icon" aria-hidden="true">↗</span></div>
+            <p class="stat-card__number">70,5<small>%</small></p>
+            <p class="stat-card__text">der registrierten Betroffenen häuslicher Gewalt waren Frauen und Mädchen.</p>
+            <p class="stat-card__source">BKA · Bundeslagebild 2023</p>
+            <div class="stat-card__dots" aria-hidden="true">•••••••</div>
+          </article>
+        </div>
+        <p class="stats__note"><span aria-hidden="true">*</span> Das Dunkelfeld ist groß: Viele Taten werden nicht angezeigt und tauchen in der Polizeistatistik nicht auf.</p>
+        <p class="stats__context"><strong>Einordnung:</strong> Auch Männer können Gewalt erfahren. Diese Seite richtet den Fokus auf Gewalt gegen Frauen; die hier genannten Statistiken beziehen sich auf Frauen beziehungsweise auf häusliche Gewalt und sind nicht direkt miteinander vergleichbar. Im BKA-Lagebild 2023 waren 70,5&nbsp;% der erfassten Betroffenen häuslicher Gewalt weiblich.</p>
+      </section>
+
+      <section class="reality" id="wissen" aria-labelledby="reality-title">
+        <div class="reality__sticker" aria-hidden="true">WISSEN<br>IST EIN<br>ANFANG</div>
+        <div class="reality__content">
+          <p class="eyebrow">02 / Was hinter den Zahlen steckt</p>
+          <h2 id="reality-title">Gewalt hat<br>viele <span>Gesichter.</span></h2>
+          <p class="reality__intro">Sie beginnt nicht immer mit einem Schlag. Kontrolle, Einschüchterung und Abwertung sind ebenfalls Gewalt. Sie kann zu Hause, am Arbeitsplatz, online oder auf der Straße stattfinden.</p>
+          <div class="reality__types">
+            <article>
+              <span>01</span>
+              <h3>Körperliche Gewalt</h3>
+              <p>Zum Beispiel schlagen, festhalten, schubsen oder jemanden am Gehen hindern.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Psychische Gewalt</h3>
+              <p>Zum Beispiel bedrohen, beleidigen, erniedrigen, kontrollieren oder von anderen isolieren.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Sexualisierte Gewalt</h3>
+              <p>Jede sexuelle Handlung oder Berührung gegen den Willen einer Person. Zustimmung muss freiwillig sein.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Digitale Gewalt</h3>
+              <p>Zum Beispiel unerwünschtes Überwachen, Belästigen oder das Teilen intimer Bilder ohne Zustimmung.</p>
+            </article>
+          </div>
+          <p class="reality__note">Diese Beispiele sind nicht vollständig. Gewalt kann viele Formen annehmen und ist niemals die Schuld der betroffenen Person.</p>
+        </div>
+        <div class="reality__quote">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>Hinschauen kann<br>einen Unterschied<br>machen.</blockquote>
+          <p>Du musst nicht alles wissen, um zuzuhören.</p>
+        </div>
+      </section>
+
+      <section class="support section-wrap" id="mithelfen" aria-labelledby="support-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / Nicht wegsehen</p>
+            <h2 id="support-title">Unterstützen<br>ohne <span>Druck.</span></h2>
+          </div>
+          <p class="section-heading__aside">Wenn sich jemand dir anvertraut, musst du keine Expertin oder kein Experte sein. Zuhören und gemeinsam Hilfe suchen kann ein Anfang sein.</p>
+        </div>
+        <div class="support-grid">
+          <article>
+            <span>01</span>
+            <h3>Zuhören</h3>
+            <p>Nimm die Person ernst. Glaube ihr und vermeide Fragen, die Schuld oder Zweifel vermitteln.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Entscheidungen respektieren</h3>
+            <p>Dränge nicht zu bestimmten Schritten. Frage, was die Person gerade braucht, und gib ihr Zeit.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Hilfe gemeinsam finden</h3>
+            <p>Biete an, eine Vertrauensperson, die Schulberatung oder eine Beratungsstelle zu kontaktieren.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Sicherheit beachten</h3>
+            <p>Konfrontiere eine möglicherweise gewaltausübende Person nicht allein. Bei akuter Gefahr: 110.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="help section-wrap" id="hilfe" aria-labelledby="help-title">
+        <div class="help__symbol" aria-hidden="true">✳</div>
+        <div class="help__content">
+          <p class="eyebrow">04 / Du bist nicht allein</p>
+          <h2 id="help-title">Hilfe ist<br><span>ein Anruf entfernt.</span></h2>
+          <p>Das Hilfetelefon „Gewalt gegen Frauen“ berät Betroffene und Menschen aus ihrem Umfeld — anonym, kostenfrei und rund um die Uhr.</p>
+          <div class="help__actions">
+            <a class="button button--yellow" href="tel:116016">116 016 <span aria-hidden="true">↗</span></a>
+            <a class="help__link" href="https://onlineberatung.hilfetelefon.de/" target="_blank" rel="noopener noreferrer">Online-Beratung <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="help__emergency">Bei akuter Gefahr: <a href="tel:110">Polizei 110</a></p>
+          <div class="help__youth">
+            <h3>Für Kinder und Jugendliche</h3>
+            <p>Die „Nummer gegen Kummer“ hört zu — kostenlos und anonym, Montag bis Samstag von 14 bis 20 Uhr.</p>
+            <a href="tel:116111">116 111</a>
+            <a href="https://www.nummergegenkummer.de/kinder-und-jugendberatung/" target="_blank" rel="noopener noreferrer">Mehr zur Beratung <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="help__badge">
+          <span>ANONYM</span><b>·</b><span>KOSTENFREI</span><b>·</b><span>RUND UM<br>DIE UHR</span>
+        </div>
+      </section>
+
+      <section class="sources section-wrap" aria-labelledby="sources-title">
+        <h2 id="sources-title">Zahlen mit Quelle.</h2>
+        <p>Die Angaben beziehen sich auf die jeweils verlinkten Veröffentlichungen. Polizeiliche Zahlen bilden nur das Hellfeld ab; tatsächliche Betroffenheit kann höher liegen.</p>
+        <ul>
+          <li><a href="https://www.who.int/news-room/fact-sheets/detail/violence-against-women" target="_blank" rel="noopener noreferrer">WHO — Violence against women <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/Lagebilder/HaeuslicheGewalt/haeuslicheGewalt_node.html" target="_blank" rel="noopener noreferrer">Bundeskriminalamt — Häusliche Gewalt <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.hilfetelefon.de/" target="_blank" rel="noopener noreferrer">Hilfetelefon „Gewalt gegen Frauen“ <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.nummergegenkummer.de/kinder-und-jugendberatung/" target="_blank" rel="noopener noreferrer">Nummer gegen Kummer — Kinder- und Jugendtelefon <span aria-hidden="true">↗</span></a></li>
+        </ul>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; <span id="current-year"></span> Frauenrechte Burgau</p>
+      <a class="brand brand--footer" href="#start"><span class="brand__mark" aria-hidden="true">F!</span><span>Frauenrechte<br>Burgau</span></a>
+      <p>Gemeinsam für ein Leben ohne Gewalt.</p>
+      <a class="footer-top" href="#start">Nach oben ↑</a>
+      <small>&copy; <span id="current-year"></span> Frauenrechte Burgau</small>
     </footer>
+
+    <dialog class="snake-dialog" aria-labelledby="snake-title">
+      <div class="snake-dialog__header">
+        <div>
+          <p class="eyebrow">Kleines Extra</p>
+          <h2 id="snake-title">Snake</h2>
+        </div>
+        <form method="dialog">
+          <button class="snake-dialog__close" aria-label="Spiel schließen">Schließen</button>
+        </form>
+      </div>
+      <p class="snake-dialog__instructions">Steuere die Schlange mit den Pfeiltasten oder WASD. Sammle die Punkte und vermeide Wand und eigenen Schwanz.</p>
+      <p class="snake-dialog__score" aria-live="polite">Punkte: <span>0</span></p>
+      <canvas class="snake-canvas" width="400" height="400" aria-label="Snake-Spielfeld"></canvas>
+      <p class="snake-dialog__status" aria-live="polite">Das Spiel läuft.</p>
+      <div class="snake-controls" aria-label="Steuerung für Touchscreens">
+        <button type="button" data-direction="up" aria-label="Nach oben">↑</button>
+        <button type="button" data-direction="left" aria-label="Nach links">←</button>
+        <button type="button" data-direction="down" aria-label="Nach unten">↓</button>
+        <button type="button" data-direction="right" aria-label="Nach rechts">→</button>
+      </div>
+      <button class="snake-dialog__restart" type="button">Neu starten</button>
+    </dialog>
 
     <script src="assets/js/main.js"></script>
   </body>
