@@ -8,20 +8,8 @@ const themeSelect = document.querySelector(".theme-picker__select");
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const themeStorageKey = "frauenrechte-burgau-theme";
 const themeColors = {
-  default: "#f7f5f1",
-  claymorphism: "#eee9f5",
-  neobrutalism: "#fff8e9",
-  glassmorphism: "#e7edf5",
-  midnight: "#1d2232",
-  ocean: "#e5f3f4",
-  forest: "#edf1e8",
-  sunset: "#fbefe8",
-  monochrome: "#f1f0ed",
-  sakura: "#fff0f4",
-  retro: "#f4ecd8",
-  ember: "#292321",
-  arctic: "#eaf3f8",
-  contrast: "#ffffff",
+  glassmorphism: "#f7b267",
+  claymorphism: "#f59a58",
 };
 
 if (themeSelect) {
@@ -41,11 +29,11 @@ if (themeSelect) {
     console.warn("Das gespeicherte Theme konnte nicht geladen werden.", error);
   }
 
-  setTheme(Object.hasOwn(themeColors, savedTheme) ? savedTheme : "default");
+  setTheme(Object.hasOwn(themeColors, savedTheme) ? savedTheme : "glassmorphism");
 
   themeSelect.addEventListener("change", () => {
     const theme = themeSelect.value;
-    setTheme(Object.hasOwn(themeColors, theme) ? theme : "default");
+    setTheme(Object.hasOwn(themeColors, theme) ? theme : "glassmorphism");
 
     try {
       localStorage.setItem(themeStorageKey, theme);
